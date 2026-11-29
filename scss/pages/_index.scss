@@ -1,3 +1,5 @@
+@use "../utilities/mixins" as *;
+
 // Grilla principal de index.html en una columna para vista mobile-first
 .index-grid {
     display: grid;
@@ -24,7 +26,7 @@
 }
 
 /* --- BREAKPOINT DESKTOP (1024px) --- */
-@media (min-width: 1024px) {
+@include desktop {
   .index-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

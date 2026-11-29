@@ -1,6 +1,7 @@
-// Contenedor general de servicios centrado y con ancho máximo
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
+// Contenedor general de servicios centrado y con ancho máximo
 .seccion-servicios {
     margin: 2rem auto;
     padding: 1rem;
@@ -17,10 +18,8 @@
 
 // Tarjeta individual para servicios
 .card-servicios {
-    background-color: $color-box-bg;
     border-radius: 0.5rem;
     padding: 1.5rem;
-    border: 1px solid rgba(255, 255, 255, 0.1);
 
     // Contenedor de la imagen dentro de la tarjeta de servicio
     .card-imagen {
@@ -29,26 +28,19 @@
         justify-content: center;
         align-items: center;
         margin-top: 1rem;
-
-        img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 0.5rem;
-        }
     }
 }
 /* --- BREAKPOINT DESKTOP (1024px) --- */
-@media (min-width: 1024px) {
+@include desktop {
   .seccion-servicios .servicios-grid {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 0.5fr;
+    grid-template-rows: auto auto;
     grid-template-areas:
       "html-card diseno-card"
       "html-card optimizacion-card";
   }
 
   .card-servicios {
-    background-color: var(--color-box-bg, #1a0b2e);
     width: 100%;
     border-radius: 0.8rem;
     padding: 2rem;

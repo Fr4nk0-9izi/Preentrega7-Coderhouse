@@ -1,4 +1,5 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 // Contenedor general de tarjetas de proyecto
 .project-container {
@@ -34,7 +35,7 @@
 }
 
 /* --- BREAKPOINT DESKTOP (1024px) --- */
-@media (min-width: 1024px) {
+@include desktop {
   .project-container {
     display: flex;
     flex-direction: row;

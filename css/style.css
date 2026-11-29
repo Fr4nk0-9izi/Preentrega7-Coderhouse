@@ -105,9 +105,7 @@ header {
   width: 85%;
   justify-content: space-around;
   margin-left: 1rem;
-  --bs-nav-link-color: $color-h-1;
-  --bs-navbar-hover-color: $color-secondary;
-  --bs-navbar-active-color: $color-secondary;
+  --bs-nav-link-hover-color: #fbf1a3;
   --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
@@ -123,13 +121,6 @@ section {
   margin: 1rem;
   padding: 1rem;
   background-color: rgba(0, 0, 0, 0.4);
-  border-radius: 0.5rem;
-}
-
-article {
-  margin: 1rem;
-  padding: 1rem;
-  background-color: rgba(200, 200, 200, 0.4);
   border-radius: 0.5rem;
 }
 
@@ -180,6 +171,57 @@ footer a:hover {
     justify-items: start;
   }
 }
+.project-card,
+.card-servicios,
+.card.card-grunge {
+  background-color: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-imagen img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.carousel-content {
+  padding: 2rem 4.5rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.carousel-content h3 {
+  color: #fbf1a3;
+  font-size: 1.4rem;
+}
+.carousel-content p {
+  color: #f0f8ff;
+  margin: 1rem 2rem;
+  line-height: 1.6;
+}
+
+.carousel-control-prev-icon {
+  position: relative;
+  left: -20px;
+  width: 2rem;
+}
+
+.carousel-control-next-icon {
+  position: relative;
+  right: -20px;
+  width: 2rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #fbf1a3;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
 .index-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -277,10 +319,8 @@ footer a:hover {
 }
 
 .card-servicios {
-  background-color: rgba(0, 0, 0, 0.4);
   border-radius: 0.5rem;
   padding: 1.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 .card-servicios .card-imagen {
   display: flex;
@@ -289,21 +329,15 @@ footer a:hover {
   align-items: center;
   margin-top: 1rem;
 }
-.card-servicios .card-imagen img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 0.5rem;
-}
 
 /* --- BREAKPOINT DESKTOP (1024px) --- */
 @media (min-width: 1024px) {
   .seccion-servicios .servicios-grid {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 0.5fr;
+    grid-template-rows: auto auto;
     grid-template-areas: "html-card diseno-card" "html-card optimizacion-card";
   }
   .card-servicios {
-    background-color: var(--color-box-bg, #1a0b2e);
     width: 100%;
     border-radius: 0.8rem;
     padding: 2rem;
@@ -340,9 +374,7 @@ footer a:hover {
   }
 }
 .card.card-grunge {
-  background-color: rgba(0, 0, 0, 0.4);
   color: #f0f8ff;
-  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 0.8rem;
 }
 
