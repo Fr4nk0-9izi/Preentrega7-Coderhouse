@@ -1,0 +1,9 @@
+@use "../utilities/variables" as *;
+
+// Variante visual de tarjeta para la página Acerca de nosotros
+.card.card-grunge {
+    background-color: $color-box-bg;
+    color: $color-text-main;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.8rem;
+}
